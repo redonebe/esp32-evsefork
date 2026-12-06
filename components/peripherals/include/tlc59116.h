@@ -10,7 +10,7 @@
 #define I2C_MASTER_TIMEOUT_MS 1000
 #define I2C_SCL_GPIO    22
 #define I2C_SDA_GPIO    21
-#define TLC_PWM       0x10        // Set PWM value for LEDs
+#define TLC_PWM       0xff        // Set PWM value for LEDs
 #define TLC_MODE0_REG 0x00
 #define TLC_MODE1_REG 0x01
 #define TLC_PWM_REG_0 0x02

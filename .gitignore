@@ -7,3 +7,5 @@
 .vscode
 unity-app
 managed_components
+**/.DS_Store
+.devcontainer

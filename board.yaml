@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://github.com/dzurikmiroslav/esp32-evse/raw/refs/heads/master/board-config/board-config-schema-1.json
+
+deviceName: ESP32-DevKitC EVSE
+
+leds:
+  charging:
+    gpio: 19
+  error:
+    gpio: 18
+  wifi:
+    gpio: 17
+
+button:
+  gpio: 0
+
+pilot:
+  gpio: 27
+  adcChannel: 0
+  levels: [2405, 2099, 1792, 1484, 728]
+
+
+
+acRelay:
+  gpios: [26]
+
+
+
+serials:
+  - type: uart
+    name: UART via USB
+    rxdGpio: 3
+    txdGpio: 1
+  
+  - type: uart
+    name: UART
+    rxdGpio: 2
+    txdGpio: 15
+
+onewire:
+  gpio: 16
+  temperatureSensor: true
+
+ota:
+  channels:
+    - name: stable
+      path: https://dzurikmiroslav.github.io/esp32-evse/ota/stable/esp32.json
+    # - name: testing
+    #   path: https://dzurikmiroslav.github.io/esp32-evse/ota/testing/esp32.json
+    # - name: bleeding edge
+    #   path: https://dzurikmiroslav.github.io/esp32-evse/ota/bleeding-edge/esp32.json
